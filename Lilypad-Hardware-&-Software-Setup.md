@@ -15,6 +15,17 @@
 
 # Software Setup:
 ## Steps:
+1. Add the following data to a arduino_secrets.h file in the same directory as the LilyPad4G.ino sketch...
+    ``` cpp
+    #define NETWORK_APN "hologram"
+    #define NETWORK_USER ""
+    #define NETWORK_PASS ""
+    #define SECRET_BROKER "<INSERT_BROKER_HERE>"
+    #define SECRET_PORT <INSERT_PORT_HERE>
+    #define DATABASE "<SET_DB_NAME_HERE>"
+    #define BROKER_USER "<INSERT_USER_HERE>"
+    #define BROKER_PASS "<INSERT_PASS_HERE>"
+    ```
 1. Remove Hypnos and connect Feather directly to the Lilypad PCB
 2. Flip the Sparkfun LTE board switch to shield mode
 3. In the Arduino IDE select the Loomified Feather M0 as your board
