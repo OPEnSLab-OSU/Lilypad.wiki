@@ -22,9 +22,8 @@
 5. After the LTE registers add the Hypnos back w/ the Feather, edit the secrets.h file, and upload the LilyPad4G.ino sketch
 
 ## Debug:
+At the top of LilyPad4G.ino...
 ``` cpp
-// At the top of LilyPad4G.ino...
-
 // UNCOMMENT THE FOLLOWING LINE TO USE INTERNET
 #define USE_INTERNET
 // UNCOMMENT THE FOLLOWING LINE TO USE RTC INTERRUPT
