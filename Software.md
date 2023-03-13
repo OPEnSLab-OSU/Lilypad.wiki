@@ -12,9 +12,15 @@
 <summary><h1>📶 LTE Shield Initialization</h1> - Click to view LTE steps</summary>
 
 1. In the Arduino IDE go to ```File > Examples > Loom > Lab Examples > WC_FastRegister```
-2. Change necessary lines and upload code
+2. Change necessary lines and upload code to init LTE board
 
 </details>
+<hr>
+<details open>
+<summary><h1>⬆️ Lilypad Sketch Upload</h1> - Click to view sketch upload instructions</summary>
 
-4. Open ```src/LilyPad4G/LilyPad4G.ino```
-5. Verify and upload code to verify installation
+1. Open ```src/LilyPad4G/LilyPad4G.ino```
+2. Make the necessary edits to the ```secrets.h``` file
+3. Verify and upload code
+
+</details>
