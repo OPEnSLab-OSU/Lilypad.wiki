@@ -1,3 +1,5 @@
 Welcome to the Lilypad wiki!
 
-Select the sections to the right to learn assembly, programming, and testing of the Lilypad.
+⚡ [Hardware Assembly](https://github.com/OPEnSLab-OSU/Lilypad/wiki/Hardware-Assembly)
+
+⚙️ [Software](https://github.com/OPEnSLab-OSU/Lilypad/wiki/Software)
