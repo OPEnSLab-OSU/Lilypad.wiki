@@ -10,6 +10,7 @@
 ### Sparkfun LTE:
 1. Solder male headers to board
 2. Switch positions: SHIELD & HARD
+3. Insert SIM card
 ### Lilypad PCB:
 1. Assemble surface mount components and reflow
 2. Solder short female headers to the PCB
