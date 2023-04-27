@@ -1,1 +1,1 @@
-# Hologram IoT Activation
+**Link to purchase:** `https://store.hologram.io/store/hyper-euicc-iot-sim-card/17/`
