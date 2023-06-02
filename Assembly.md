@@ -3,6 +3,8 @@
 ### Parts required:
 <img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/71784728/a248ae31-91cb-4027-82e8-ccdcfee9880b" width=400>
 
+\+ VEML7700, SHT35, and DS18B20 sensors
+
 ### Step 1:
 - Plug in the lipo battery to the jst connector
 - Screw in the thermistor terminals shown in the image below (wire orientation does not matter)
