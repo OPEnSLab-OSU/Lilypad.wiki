@@ -3,19 +3,19 @@
 ### Parts required:
 <img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/71784728/a248ae31-91cb-4027-82e8-ccdcfee9880b" width=400>
 
-- PCBs: Feather M0, Hypnos, Lilypad and LTE
+- PCBs: [Feather M0](https://www.adafruit.com/product/2772), Hypnos v3.2, [Lilypad](https://github.com/OPEnSLab-OSU/Lilypad/tree/main/PCB/LP_MotherBoard_v1) and [LTE](https://www.sparkfun.com/products/14997)
 
-- [VEML7700 right angle](https://www.adafruit.com/product/5378), [SHT31](https://www.dfrobot.com/product-2160.html), and [DS18B20](https://www.adafruit.com/product/381) sensors
+- [VEML7700 right angle](https://www.adafruit.com/product/5378), [SHT31](https://www.dfrobot.com/product-2160.html), and [DS18B20](https://www.adafruit.com/product/381) sensors, [four wire cable](https://www.amazon.com/Conductor-Electrical-Stranded-Extension-Automotive/dp/B0BVYXPMM4/ref=sr_1_6?crid=RZDPPX77JVVJ&keywords=4%2BConductor%2BElectrical%2BWire%2B22awg&qid=1682638333&s=industrial&sprefix=4%2Bconductor%2Belectrical%2Bwire%2B22awg%2Cindustrial%2C143&sr=1-6&th=1)
 
-- [Pelican case](https://www.pelican.com/us/en/product/cases/micro/1030), PG7 cable glands, silicone sealant, silicone grease
+- [Pelican case](https://www.pelican.com/us/en/product/cases/micro/1030), [PG7 cable glands](https://www.mouser.com/ProductDetail/546-1427NCGPG7B), silicone sealant, silicone grease, [stepped drill bit](https://www.mcmaster.com/8841A21/)
 
-- [Lithium ion polymer battery](https://www.adafruit.com/product/5035) and [thermistor](https://www.adafruit.com/product/372)
+- [Lithium ion polymer battery](https://www.adafruit.com/product/5035), [thermistor](https://www.adafruit.com/product/372), and heat shrink
 
 - [Solar panel](https://voltaicsystems.com/6-watt-panel/)
 
 ### Step 0:
 - Take the insert out of the case.
-- Drill four holes, two in each of the narrow sides, in the pelican case for the PG7 glands using a stepped bit.
+- Drill four holes, two in each of the narrow sides, in the pelican case for the PG7 glands using the stepped bit.
 
 <img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/4020f22d-fecf-4eec-8dab-6245e84542dd" width=400>
 
