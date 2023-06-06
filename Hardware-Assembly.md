@@ -2,7 +2,7 @@
 <summary><h1>🛠️ Initial Assembly</h1> - Click to view initial assembly steps</summary>
 
 ### Hypnos:
-1. Assemble short male headers to underside and short female headers on the top side
+1. Assemble short male headers to underside (control) and short female headers on the top side (feather)
 2. Insert coin cell battery for RTC
 3. Add SD card for logging
 
@@ -41,7 +41,7 @@
     <img src="https://user-images.githubusercontent.com/71784728/231925106-22d8d4b6-6bed-4900-837c-c1f8d6c94bf7.gif" height=300 />
 
 ### VEML7700, SHT31, DS18B20:
-1. Cut wire to appropriate length
+1. Cut wire to appropriate length: half length for SHT31 and DS18B20, and full length for VEML7700
 2. Strip and tin wire ends
 
 </details>
@@ -53,7 +53,7 @@
 
     <img src="https://user-images.githubusercontent.com/71784728/231925212-a99ee019-a4f6-4e79-8571-29054c3b7532.jpg" height=300 />
 
-2. Stack the assembled Feather M0 onto the Hypnos PDB and slot into the female headers
+2. Stack the assembled Feather M0 onto the Hypnos PCB and slot into the female headers
 
     <img src="https://user-images.githubusercontent.com/71784728/231925236-1833a501-512d-4c13-8a5a-588b5d9ddbce.jpg" height=300 />
     <img src="https://user-images.githubusercontent.com/71784728/231925255-5086dcda-50b4-48dd-8a63-77909d1195d3.jpg" height=300 />
