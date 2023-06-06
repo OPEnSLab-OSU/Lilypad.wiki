@@ -3,11 +3,35 @@
 ### Parts required:
 <img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/71784728/a248ae31-91cb-4027-82e8-ccdcfee9880b" width=400>
 
-\+ VEML7700, SHT35, and DS18B20 sensors
+- PCBs: Feather M0, Hypnos, Lilypad and LTE
+
+- [VEML7700 right angle](https://www.adafruit.com/product/5378), [SHT31](https://www.dfrobot.com/product-2160.html), and [DS18B20](https://www.adafruit.com/product/381) sensors
+
+- [Pelican case](https://www.pelican.com/us/en/product/cases/micro/1030), PG7 cable glands, silicone sealant, silicone grease
+
+- [Lithium ion polymer battery](https://www.adafruit.com/product/5035) and [thermistor](https://www.adafruit.com/product/372)
+
+- [Solar panel](https://voltaicsystems.com/6-watt-panel/)
+
+### Step 0:
+- Take the insert out of the case.
+- Drill four holes, two in each of the narrow sides, in the pelican case for the PG7 glands using a stepped bit.
+
+<img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/4020f22d-fecf-4eec-8dab-6245e84542dd" width=400>
+
+- For each PG7 cable gland, put silicone sealant on the threads, insert into the case, and screw on the nut.
+
+<img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/aa6c9a8e-82b4-47ec-ae89-899795bced73" width=400>
+
+- Cut out a rectangle from the case insert on each narrow end to accommodate the nuts.
+<img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/891690d0-15d5-4270-9904-cfe6dd42cf5b" width=400>
+
+- Place the insert back into the case ensuring that the rim is seated completely
+<img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/5711aafa-78c2-4aee-abda-25865cb0e551" width=400>
 
 ### Step 1:
-- Plug in the lipo battery to the jst connector
-- Screw in the thermistor terminals shown in the image below (wire orientation does not matter)
+- Plug the LiPo battery into the JST connector on the Lilypad PCB
+- Screw the thermistor wires into terminals shown in the image below (wire orientation does not matter)
 
 <img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/71784728/0c40c6c1-a5fe-445a-97f9-5a2b0002628e" width=400>
 
@@ -18,26 +42,36 @@
 <img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/71784728/26a75d8e-7cc0-45ec-8f40-5ae4ad806e4a" width=400>
 
 ### Step 3:
-- Route the solar panel cable through the top right cable gland
-- Screw in the positive an negative wires into the bottom right screw terminal in the [correct terminals](https://github.com/OPEnSLab-OSU/Lilypad/wiki/Hardware-Assembly#-lilypad-assembly).
+- Cut off the connector on the end of the solar panel cable, strip back the outer and inner jackets, and tin the wires.
+- Route the solar panel cable through the top right cable gland.
+- Screw in the positive and negative wires into the bottom right screw terminal in the [correct terminals](https://github.com/OPEnSLab-OSU/Lilypad/wiki/Hardware-Assembly#-lilypad-assembly): positive adjacent to thermistor screw terminals.
 
 <img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/71784728/40dd1112-c107-4b9f-8039-4de04deaa9d3" width=400>
 
 ### Step 4:
-- Route the DS18B20 sensor through the top left cable gland
-- Screw in the wires to the proper terminals as shown [here](https://github.com/OPEnSLab-OSU/Lilypad/wiki/Hardware-Assembly#-lilypad-assembly).
+- Cut the DS18B20 sensor cable in half, strip back the outer jacket by approximate 3 cm, strip back each individual wire jacket by approximately 3 mm, and tin the wires.
+- Route the DS18B20 sensor cable through the top left cable gland
+- Screw in the wires to the proper terminals as shown [here](https://github.com/OPEnSLab-OSU/Lilypad/wiki/Hardware-Assembly#-lilypad-assembly). Note this is easier to accomplish without the Hypnos and M0 stacked on the Lilypad PCB.
 
 <img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/71784728/69c57002-2fac-46bb-a586-9fcd6e6440f5" width=400>
 
 ### Step 5:
-- Route the VEML7700 cable through the bottom left cable gland
+- Cut a 30 cm length of four wire cable. Strip back the outer jacket on each end by approximate 3 cm, strip back each individual wire jacket by approximately 3 mm, and tin the wires on one end.
+- Insert the ends of the wires into the VEML7700 PCB from the back, and solder into place.
+
+<img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/02dfef9b-49c8-4cdb-a5b3-c8f6cc623493" width=400>
+
+- Route the unattached side of the VEML7700 cable through the bottom left cable gland
 - Screw in the wires to the proper terminals in the bottom left terminal block as shown [here](https://github.com/OPEnSLab-OSU/Lilypad/wiki/Hardware-Assembly#-lilypad-assembly).
 
 <img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/71784728/93e7d5a1-20c0-4680-b0d4-d497762220b5" width=400>
 
 ### Step 6:
-- Route the SHT35 cable through the bottom right cable gland to the middle left screw terminal
+- Cut the SHT31 sensor cable in half, strip back the outer jacket by approximate 3 cm, strip back each individual wire jacket by approximately 3 mm, and tin the wires.
+- Route the SHT31 cable through the bottom right cable gland to the middle left screw terminal
 - Screw in the proper colored wires into the terminal block as shown [here](https://github.com/OPEnSLab-OSU/Lilypad/wiki/Hardware-Assembly#-lilypad-assembly).
 
 <img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/71784728/f2db3624-ebbb-4760-8a29-914bed6aadb6" width=400>
 
+### Step 7:
+- Smear silicone grease on the part of the insert that interfaces with the top lid.
