@@ -7,7 +7,7 @@
 
 - [VEML7700 right angle](https://www.adafruit.com/product/5378), [SHT31](https://www.dfrobot.com/product-2160.html), and [DS18B20](https://www.adafruit.com/product/381) sensors, [four wire cable](https://www.amazon.com/Conductor-Electrical-Stranded-Extension-Automotive/dp/B0BVYXPMM4/ref=sr_1_6?crid=RZDPPX77JVVJ&keywords=4%2BConductor%2BElectrical%2BWire%2B22awg&qid=1682638333&s=industrial&sprefix=4%2Bconductor%2Belectrical%2Bwire%2B22awg%2Cindustrial%2C143&sr=1-6&th=1)
 
-- [Pelican case](https://www.pelican.com/us/en/product/cases/micro/1030), [PG7 cable glands](https://www.mouser.com/ProductDetail/546-1427NCGPG7B), silicone sealant, silicone grease, [stepped drill bit](https://www.mcmaster.com/8841A21/)
+- [Pelican case](https://www.pelican.com/us/en/product/cases/micro/1030), [PG7 cable glands](https://www.mouser.com/ProductDetail/546-1427NCGPG7B), [silicone sealant](https://www.amazon.com/gp/product/B0002UEPVI/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1), [silicone grease](https://www.grainger.com/product/SUPER-LUBE-Multipurpose-Grease-White-45NA53), [stepped drill bit](https://www.mcmaster.com/8841A21/)
 
 - [Lithium ion polymer battery](https://www.adafruit.com/product/5035), [thermistor](https://www.adafruit.com/product/372), and heat shrink
 
