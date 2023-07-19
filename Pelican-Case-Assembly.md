@@ -1,4 +1,5 @@
-## Pelican Case Assembly:
+<details open>
+<summary><h1>🛠️ Case Assembly</h1> - Click to view case assembly steps</summary>
 
 ### Parts required:
 <img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/71784728/a248ae31-91cb-4027-82e8-ccdcfee9880b" width=400>
@@ -75,3 +76,5 @@
 
 ### Step 7:
 - Smear silicone grease on the part of the insert that interfaces with the top lid.
+
+</details>
