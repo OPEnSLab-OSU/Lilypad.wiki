@@ -14,8 +14,8 @@
 - [Solar panel](https://voltaicsystems.com/6-watt-panel/)
 
 ### Step 0:
-- Take the insert out of the case.
-- Drill four holes, two in each of the narrow sides, in the pelican case for the PG7 glands using the stepped bit.
+- Take the silicone insert out of the case.
+- Drill four holes, two in each of the narrow sides, in the pelican case for the PG7 glands using the stepped bit. Each hole should be approximately 10mm down from the fillet, and 10mm to the left and right of the middle.
 
 <img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/4020f22d-fecf-4eec-8dab-6245e84542dd" width=400>
 
