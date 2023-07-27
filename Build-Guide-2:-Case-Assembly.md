@@ -89,7 +89,7 @@
 <img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/dba5b59f-4ceb-4253-bb36-43ea7a73990a.png" height=400 />
 <img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/71784728/f2db3624-ebbb-4760-8a29-914bed6aadb6" height=400 />
 
-### Waterproofing:
+### Waterproofing
 - Smear silicone grease on the part of the insert that interfaces with the top lid.
 - Tighten the outer nut of all cable glands around each of the cables. Do not over tighten as this will disrupt the silicone sealant around the threads and nut inside the case.
 
