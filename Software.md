@@ -23,7 +23,7 @@
 
 ![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/ea3b1915-4514-45d3-a5b7-8ff443ac0ab3)
 
-5. Upload the file to a Feather MO stacked on the LTE board, and open the serial monitor when completed. If using without a serial monitor connection, first comment out the _while (!Serial.available());_ on line 74. 
+5. Upload the file to a Feather MO stacked on the LTE board, and open the serial monitor when completed. If using without a serial monitor connection, first comment out the ```while (!Serial.available());``` on line 74. 
 
 6. If using the serial monitor, the following messages confirm successful initialization (italicized variable names will be replaced by ones of your choice). Alternatively, the blue LED on the 4G board will only flash once registered.
 - Set mobile network operator to _MOBILE_NETWORK_STRINGS[MOBILE_NETWORK_OPERATOR]_
