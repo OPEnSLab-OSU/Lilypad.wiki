@@ -7,6 +7,7 @@ Project Members: **Cameron Whitlow**, **Aiden Olsen**
 
 Fresh water is becoming one of the most valuable resources in the world. The Lilypad aims to provide live data to assist in water loss prevention and water management. The Lilypad aims to be a low cost alternative to traditional methods of long term monitoring. To assist water management the Lilypad collects water temperature, air temperature, air humidity, and Solar Energy per square meter logging the data locally to a SD card and sending the data over 4G for live monitoring.
 
+![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/13104fd4-314a-4f53-a57e-4daf4c845028)
 
 ## Specifications Table
 
@@ -24,9 +25,20 @@ Using our current sensor suite is not a traditional ways of measuring water loss
 
 2. ## Hardware Description
 
-The Lilypad is a floating platform for long term water sensing. Using three thick acrylic panels the Lilypad captures two buoys, a solar panel and electronics box. Leaving mounting points for sensors, counterweights, and deployment. Using laser cutting to capture, orient, and provide structure to the components of the buoy allows us to cut costs significantly. 
+The Lilypad is a floating platform for long term water sensing. Using three thick acrylic panels the Lilypad captures two buoys, a solar panel and electronics box. The Lilypad structure includes mounting points for sensors, counterweights, and deployment. By using laser cut acrylic to capture, orient, and provide structure to the components of the buoy, we are able to cut costs significantly. 
+
+The Lilypad main electronics consist of the Feather M0 microcontroller with the OPEnS Hypnos for data logging, real time clock, and power control and a custom PCB for connecting sensors and a solar charging circuit. Sensors include a [DS18B20](https://www.adafruit.com/product/381)thermistor for water temperature, a [SHT31](https://www.dfrobot.com/product-2160.html) air temperature and relative humidity sensor, and a [VEML7700](https://www.adafruit.com/product/5378) lux sensor. It is powered by a [6W 6V solar panel](https://voltaicsystems.com/6-watt-panel/) and [10050mAh lithium ion polymer battery](https://www.adafruit.com/product/5035). Cellular connectivity is provided by the [SparkFun LTE CAT M1/NB-IoT Shield](https://www.sparkfun.com/products/14997) which uses the [ublox SARA-R410M-02B](https://cdn.sparkfun.com/assets/e/1/c/e/e/SARA-R4_Data_Sheet.pdf) for global coverage using LTE bands 1, 2, 3, 4, 5, 8, 12, 13, 17, 18, 19, 20, 25, and 26.
+
+The Lilypad firmware consists of an [Arduino sketch](https://github.com/OPEnSLab-OSU/Lilypad/blob/main/Code/LilyPad4G/LilyPad4G.ino) which includes the [Loom4](https://github.com/OPEnSLab-OSU/Loom-V4), [VEML7700]((https://github.com/OPEnSLab-OSU/Lilypad/tree/main/Code/Adafruit_VEML7700_Library_Altered)), [OneWire](https://www.arduino.cc/reference/en/libraries/onewire/), and [DallasTemperature](https://www.arduino.cc/reference/en/libraries/dallastemperature) libraries.
 
 3. ## Design Files Summary
+
+* [LP_Raft-v1.dxf](https://github.com/OPEnSLab-OSU/Lilypad/blob/main/CAD/LP_Raft-v1.dxf)
+* [LP_StructurePanel_A-v1.dxf](https://github.com/OPEnSLab-OSU/Lilypad/blob/main/CAD/LP_StructurePanel_A-v1.dxf)
+* [LP_StructurePanel_B-v2.dxf](https://github.com/OPEnSLab-OSU/Lilypad/blob/main/CAD/LP_StructurePanel_B-v2.dxf)
+* [LP_VEML_Mount v4.dxf](https://github.com/OPEnSLab-OSU/Lilypad/blob/main/CAD/LP_VEML_Mount%20v4.dxf)
+* [LilyPad4G.ino](https://github.com/OPEnSLab-OSU/Lilypad/blob/main/Code/LilyPad4G/LilyPad4G.ino)
+* [Adafruit_VEML7700_Library_Altered](https://github.com/OPEnSLab-OSU/Lilypad/tree/main/Code/Adafruit_VEML7700_Library_Altered)
 
 4. ## Bill of Materials Summary
 
