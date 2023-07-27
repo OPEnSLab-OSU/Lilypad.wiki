@@ -22,20 +22,24 @@
     <img src="https://user-images.githubusercontent.com/71784728/231924696-a224330d-009b-4b6d-b540-cad70c7d8cfb.jpg" height=300 />
 
 ### Lilypad PCB
-1. Assemble surface mount components and reflow
+1. Put solder paste on all solder pads, set surface mount components in place, and reflow.
+
+<img src="https://github.com/OPEnSLab-OSU/Lilypad/blob/main/Documentation/images/LilypadPCB_design_labeled.png" height=300 />
 
     <img src="https://user-images.githubusercontent.com/71784728/231924802-dc374c2c-8af7-4d64-be26-2774339266b0.jpg" height=300 />
 
-2. Solder short female headers to the PCB
-3. Solder screw terminals in corresponding spots
-4. Add power switch
+3. Solder short 12 and 16 pin female headers to the top side of the PCB for the Feather MO.
+4. Solder screw terminals in corresponding spots
+5. Solder on power switch, then bend headers at 90 degree angle so switch is flat on PCB.
 
     <img src="https://user-images.githubusercontent.com/71784728/231924833-23fb0f01-a90e-4a0f-b334-e59fd956ede5.jpg" height=300 />
+
+6. Solder short male headers to top and bottom rows of through holes on the bottom side of the PCB for the LTE board.
 
 ### Battery
 1. Make a tiny slice in battery casing (make sure to not cut into a cell)
 2. Insert the 10k thermistor and tape to secure 
-3. Place heat shrink round battery JST and thermistor
+3. Place heat shrink around the battery JST cable and thermistor
 
     <img src="https://user-images.githubusercontent.com/71784728/231924881-bb2b6cc7-dacf-465b-b399-beb640ab4b39.jpg" height=300 />
     <img src="https://user-images.githubusercontent.com/71784728/231925106-22d8d4b6-6bed-4900-837c-c1f8d6c94bf7.gif" height=300 />
