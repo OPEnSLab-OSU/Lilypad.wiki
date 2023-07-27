@@ -16,7 +16,8 @@
 
 ### Case Modifications
 - Take the rubber insert out of the case.
-- Drill four holes, two in each of the narrow sides, in the pelican case for the PG7 glands using the stepped bit. Each hole should be approximately 10mm down from the fillet, and 10mm to the left and right of the middle.
+- Start by marking and punching the locations of the holes for the cable glands: two in each of the narrow sides with each hole should be approximately 10mm down from the fillet, and 10mm to the left and right of the middle.
+- Drill the four holes in the pelican case for the PG7 glands using the 1/2" stepped bit. 
 
 <img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/4020f22d-fecf-4eec-8dab-6245e84542dd" width=400>
 
