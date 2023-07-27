@@ -39,7 +39,7 @@
 ### Battery
 1. Make a tiny slice in battery casing (make sure to not cut into a cell)
 2. Insert the 10k thermistor and tape to secure 
-3. Place heat shrink around the battery JST cable and thermistor
+3. Place heat shrink around the battery JST and thermistor cables, and heat to shrink.
 
     <img src="https://user-images.githubusercontent.com/71784728/231924881-bb2b6cc7-dacf-465b-b399-beb640ab4b39.jpg" height=300 />
     <img src="https://user-images.githubusercontent.com/71784728/231925106-22d8d4b6-6bed-4900-837c-c1f8d6c94bf7.gif" height=300 />
