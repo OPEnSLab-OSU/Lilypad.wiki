@@ -40,10 +40,6 @@
     <img src="https://user-images.githubusercontent.com/71784728/231924881-bb2b6cc7-dacf-465b-b399-beb640ab4b39.jpg" height=300 />
     <img src="https://user-images.githubusercontent.com/71784728/231925106-22d8d4b6-6bed-4900-837c-c1f8d6c94bf7.gif" height=300 />
 
-### VEML7700, SHT31, DS18B20
-1. Cut each wire to appropriate length: half length for SHT31 and DS18B20, and full length for VEML7700
-2. Strip and tin wire ends
-
 </details>
 <hr>
 <details open>
