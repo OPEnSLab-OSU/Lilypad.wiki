@@ -1,3 +1,15 @@
+# Structural Components
+
+![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/4ce5ff5d-c4f8-416e-9e42-540f8639a8e1)
+
+![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/d409e375-ec36-4a55-8aab-9c240478bd9d)
+
+![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/1ca7d56e-1e63-4fe9-8a84-fd5f03e399f8)
+
+![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/27c37f21-213e-49da-8547-2dec9a65f4c0)
+
+![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/b9b60f89-f948-4827-8c27-8c185f6bb7da)
+
 1. Slide the VEML sensor mount into Structure Panel B with the untabbed side first. Mount can be on the left or right side.
 
 ![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/142682a7-417d-4e21-acd0-4c58f4b084c2)
