@@ -58,7 +58,7 @@ The Lilypad firmware consists of an [Arduino sketch](https://github.com/OPEnSLab
 |	Electrical	|	Thermister	|	1	|	[Adafruit](https://www.adafruit.com/product/372)	|	372	|	4	|	4	|
 |	Electrical	|	Heat shrink	|	1	|	[Amazon](https://www.amazon.com/gp/product/B084GDLSCK/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)	|		|	13.99	|	13.99	|
 |		|		|		|		|		|		|		|
-|	PCB	|	LilyPadv2 Motherboard	|	1	|	[OPEnS Github](https://github.com/OPEnSLab-OSU/Lilypad/blob/main/PCB/LP_MotherBoard_v1/lilypad_V2.brd)	|		|		|	21.82	|
+|	PCB	|	LilyPadv2 Motherboard	|	1	|	[OPEnS Github](https://github.com/OPEnSLab-OSU/Lilypad/blob/main/PCB/LP_MotherBoard_v1/lilypad_V2.brd)	|	1	|	24.50	|	4.90	|
 |	PCB	|	Green LED	|	1	|	[Mouser](https://www.mouser.com/ProductDetail/Lite-On/LTST-C191KGKT?qs=xSPZu9B1aMCRQ5ACasEYAg%3D%3D)	|	indicator, 160-1446-1-ND	|	0.26	|	0.26	|
 |	PCB	|	Red LED	|	1	|	[Mouser](https://www.mouser.com/ProductDetail/Lite-On/LTST-C191KRKT?qs=BAIUz4Y8PJBLfOhzue0q%252BA%3D%3D)	|	indicator, 160-1447-1-ND	|	0.26	|	0.26	|
 |	PCB	|	D2 (SK34A)	|	1	|	[Mouser](https://www.mouser.com/ProductDetail/Micro-Commercial-Components-MCC/SK34AFL-TP?qs=%2F9jDaHz9Z2hx3laGbsEE%252BA%3D%3D)	|	SK34AFL-TP 	|	0.48	|	0.48	|
