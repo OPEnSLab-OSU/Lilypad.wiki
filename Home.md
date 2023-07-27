@@ -77,13 +77,3 @@ The Lilypad is a floating platform for long term water sensing. Using three thic
 |	Mechanical	|	Silicone grease	|	1	|	[Grainger](https://www.grainger.com/product/SUPER-LUBE-Multipurpose-Grease-White-45NA53)	|	Item 45NA53	|	0.8	|	0.8	|
 |	Mechanical	|	Stepped drill bit for PG7	|	1	|	[McMaster](https://www.mcmaster.com/8841A21/)	|	8841A21	|	21.85	|	-	|
 |	Mechanical	|	HDPE bottles	|	2	|	[VWR](https://us.vwr.com/store/product/4589610/vwr-laboratory-bottles-high-density-polyethylene)	|	ChemStores ABB500, VWR 414004-158	|	7.255	|	14.51	|
-
-5. ## Build Instructions
-
-⚡ [Electronics Assembly](https://github.com/OPEnSLab-OSU/Lilypad/wiki/Electronics-Assembly)
-
-⚡ [Pelican Case Assembly](https://github.com/OPEnSLab-OSU/Lilypad/wiki/Pelican-Case-Assembly)
-
-⚡ [Hardware Assembly](https://github.com/OPEnSLab-OSU/Lilypad/wiki/Hardware-Assembly)
-
-⚙️ [Software](https://github.com/OPEnSLab-OSU/Lilypad/wiki/Software)
