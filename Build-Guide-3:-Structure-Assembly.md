@@ -34,11 +34,7 @@ Figure 3: Structure Panel B with VEML and solar panel mounted.
 
 ## Structure Panel A Insertion
 
-4. Turn Structure Panel A horizontal, and slide into the large gap in Structure Panel B until the bottom middle notch is over Structure Panel A.
-
-![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/ecf82a06-27d6-47aa-8cfc-6eef284bfb52)
-
-Figure 4: Rendering of Structure Panel A.
+* Turn Structure Panel A horizontal, and slide into the large gap in Structure Panel B until the bottom middle notch is over Structure Panel A.
 
 ![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/4fe50e1d-b5f4-4176-ad5a-32a4a866823f)
 
