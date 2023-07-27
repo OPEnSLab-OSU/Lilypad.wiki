@@ -1,5 +1,5 @@
 <details open>
-<summary><h1>🛠️ Initial Assembly</h1> - Click to view initial assembly steps</summary>
+<summary><h1>🛠️ Component Assembly</h1> - Click to view initial assembly steps</summary>
 
 ### Hypnos:
 1. Assemble short male headers to underside (control) and short female headers on the top side (feather)
