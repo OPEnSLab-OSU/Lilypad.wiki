@@ -4,7 +4,7 @@
 <summary><h1>⬇ Software Install</h1></summary>
 
 1. Follow the LoomV4 [installation steps](https://github.com/OPEnSLab-OSU/Loom-V4#install).
-2. Use Loom4 version committed June 13, 2023 ([63b8fd5](63b8fd5571925c7c8485da7fb281c45754fe824b)) or later by downloading repository and replacing Loom library folder contents at (for Windows) _C:\Users\_____\AppData\Local\Arduino15\packages\loom4\hardware\samd\4.3.0\libraries\Loom_ with the repository folder.
+2. Use Loom4 version committed June 13, 2023 ([63b8fd5](63b8fd5571925c7c8485da7fb281c45754fe824b)) or later by downloading repository and replacing Loom library folder contents at (for Windows) ```C:\Users\_____\AppData\Local\Arduino15\packages\loom4\hardware\samd\4.3.0\libraries\Loom``` with the repository folder.
 3. Clone the LilyPad repo to the Arduino folder with:
 ```git clone https://github.com/OPEnSLab-OSU/Lilypad``` or by downloading as a zip archive and unzipping.
 4. Move the Adafruit_VEML7700_library_Altered folder to your computer's Arduino libraries folder.
@@ -17,9 +17,9 @@
 <summary><h1>📶 LTE Shield Initialization</h1></summary>
 
 1. In the Arduino IDE go to ```File > Examples > Loom > Lab Examples > WC_FastRegister``` or get the most recent version from [Github](https://github.com/OPEnSLab-OSU/Loom-V4/blob/main/examples/Lab%20Examples/WC_FastRegister/WC_FastRegister.ino).
-2. Set the MOBILE_NETWORK_OPERATOR on line 20 to one of the options listed in lines 15-19.
+2. Set the ```MOBILE_NETWORK_OPERATOR``` on line 20 to one of the options listed in lines 15-19.
 3. Lookup the appropriate [Mobile Country Code (MCC) and Mobile Network Code (MNC)](https://mcc-mnc-list.com/list) for the carrier in your deployment location.
-4. For the op structure (currently on lines 103-107 and setup for AT&T), change the shortOp and longOp to match the name of the carrier you have selected, and the numOp to match the combined MCC and MNC.
+4. For the op structure (currently on lines 103-107 and setup for AT&T), change the ```op.shortOp``` and ```op.longOp``` to match the name of the carrier you have selected, and the ```op.numOp``` to match the combined MCC and MNC.
 
 ![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/ea3b1915-4514-45d3-a5b7-8ff443ac0ab3)
 
