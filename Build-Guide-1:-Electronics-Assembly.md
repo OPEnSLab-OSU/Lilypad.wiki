@@ -24,9 +24,9 @@
 ### Lilypad PCB
 1. Put solder paste on all solder pads, set surface mount components in place, and reflow.
 
-    <img src="https://github.com/OPEnSLab-OSU/Lilypad/blob/main/Documentation/images/LilypadPCB_design_labeled.png" height=300 />
+    <img src="https://github.com/OPEnSLab-OSU/Lilypad/blob/main/Documentation/images/LilypadPCB_design_labeled.png" height=400 />
 
-    <img src="https://user-images.githubusercontent.com/71784728/231924802-dc374c2c-8af7-4d64-be26-2774339266b0.jpg" height=300 />
+    <img src="https://user-images.githubusercontent.com/71784728/231924802-dc374c2c-8af7-4d64-be26-2774339266b0.jpg" height=400 />
 
 3. Solder short 12 and 16 pin female headers to the top side of the PCB for the Feather MO.
 4. Solder screw terminals in corresponding spots with the openings facing out from the board.
