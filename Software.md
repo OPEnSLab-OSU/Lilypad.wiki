@@ -35,7 +35,7 @@
 <details open>
 <summary><h1>⬆️ Lilypad Sketch Modification and Upload</h1></summary>
 
-1. Open ```src/LilyPad4G/LilyPad4G.ino``` from the Github repository.
+1. Open ```src/LilyPad4G/LilyPad4G.ino``` from the folder you cloned or downloaded from the Github repository.
 2. Modify the COLLECTION_NAME on line 13 to match the device e.g. LP1. This will be how the device will be identified on MongoDB.
 3. Modify the third entry in the Loom_Hypnos hypnos object creation on line 38 to match the time zone the device will be deployed in. The list of options is available from the [Loom library](https://github.com/OPEnSLab-OSU/Loom-V4/blob/0a2f8fa814d40a4ef25e822e79fa749b4710098d/src/Hardware/Loom_Hypnos/Loom_Hypnos.h#L30).
 4. Create a file called `arduino_secrets.h` in the `LilyPad4G folder
