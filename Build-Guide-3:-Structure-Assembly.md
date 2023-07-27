@@ -1,4 +1,4 @@
-# Structural Components
+## Structural Components
 
 ![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/4ce5ff5d-c4f8-416e-9e42-540f8639a8e1)
 
@@ -10,23 +10,29 @@
 
 ![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/b9b60f89-f948-4827-8c27-8c185f6bb7da)
 
-1. Slide the VEML sensor mount into Structure Panel B with the untabbed side first. Mount can be on the left or right side.
+## VEML Sensor attachment
+
+* Slide the VEML sensor mount into Structure Panel B with the untabbed side first. Mount can be on the left or right side.
 
 ![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/142682a7-417d-4e21-acd0-4c58f4b084c2)
 
 Figure 1: Rendering of Structure Panel B with VEML sensor mount.
 
-2. Use two M2.5 bolts and nuts to fasten the VML sensor to the mount with the sensor pointed away from the rounded cutouts.
+* Use two M2.5 bolts and nuts to fasten the VML sensor to the mount with the sensor pointed away from the rounded cutouts.
 
 ![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/0be9eb84-d1af-423d-a379-632d15d96f64)
 
 Figure 2: Left: Rendering of Structure Panel B with VEML sensor mount and VEML sensor. Right: Photo of VEML sensor mounted on Structure Panel B with solar panel in place.
 
-3. Unscrew two of the mounting nuts from the solar panel and side into the top in the notches for Structure Panel B. The wire should be on the same side of Structure Panel B as the slot for the VML sensor. Re-attach the mounting nuts.
+## Solar panel attachment
+
+* Unscrew two of the mounting nuts from the solar panel and side into the top in the notches for Structure Panel B. The wire should be on the same side of Structure Panel B as the slot for the VML sensor. Re-attach the mounting nuts.
 
 ![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/0a2d7570-c926-47f2-8cd4-e0d65d5a9ad3)
 
 Figure 3: Structure Panel B with VEML and solar panel mounted.
+
+## Structure Panel A Insertion
 
 4. Turn Structure Panel A horizontal, and slide into the large gap in Structure Panel B until the bottom middle notch is over Structure Panel A.
 
@@ -38,7 +44,7 @@ Figure 4: Rendering of Structure Panel A.
 
 Figure 5: Structure Panel A being slotted into Structure Panel B.
 
-5. Rotate Structure Panel A so that it is vertical, and slide until the notches for the two panels are snug.
+* Rotate Structure Panel A so that it is vertical, and slide until the notches for the two panels are snug.
 
 ![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/11415d21-7862-43a0-a07c-247d99f11e99)
 
