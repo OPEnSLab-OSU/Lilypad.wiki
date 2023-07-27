@@ -1,6 +1,5 @@
 Welcome to the Lilypad wiki!
 
-# Lilypad | [Wiki](https://github.com/OPEnSLab-OSU/Lilypad/wiki)
 Project Lead: **Colin Hale-Brown**
 Project Members: **Cameron Whitlow**, **Aiden Olsen**
 
