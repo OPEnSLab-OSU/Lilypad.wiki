@@ -1,5 +1,5 @@
 <details open>
-<summary><h1>⬇ Software Install</h1> - Click to view software installation steps</summary>
+<summary><h1>⬇ Firmware Install</h1> - Click to view firmare installation steps</summary>
 
 1. Follow LoomV4 installation steps from the link provided [here](https://github.com/OPEnSLab-OSU/Loom-V4)
 2. Clone the repo to arduino folder with:
