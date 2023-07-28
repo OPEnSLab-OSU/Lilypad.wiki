@@ -20,7 +20,7 @@ Figure 1: Rendering of Structure Panel B with VEML sensor mount.
 
 * Use two M2.5 bolts and nuts to fasten the VML sensor to the mount with the sensor pointed away from the rounded cutouts.
 
-![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/0be9eb84-d1af-423d-a379-632d15d96f64)
+<img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/75811760/9ff57e3b-5537-4f05-9110-f8ca824ad431" alt= "" width="50%" height="50%" /><img src="https://github.com/OPEnSLab-OSU/Lilypad/assets/75811760/be26e915-e225-4731-a131-f9ca2a247eae" alt= "" width="50%" height="50%" />
 
 Figure 2: Left: Rendering of Structure Panel B with VEML sensor mount and VEML sensor. Right: Photo of VEML sensor mounted on Structure Panel B with solar panel in place.
 
@@ -31,6 +31,8 @@ Figure 2: Left: Rendering of Structure Panel B with VEML sensor mount and VEML s
 ![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/0a2d7570-c926-47f2-8cd4-e0d65d5a9ad3)
 
 Figure 3: Structure Panel B with VEML and solar panel mounted.
+
+
 
 ## Structure Panel A Insertion
 
