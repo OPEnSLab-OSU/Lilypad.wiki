@@ -46,3 +46,12 @@ Figure 5: Structure Panel A being slotted into Structure Panel B.
 
 ![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/11415d21-7862-43a0-a07c-247d99f11e99)
 
+Figure 6: Left: Rendering of Structure Panels A and B in place with solar panel. Red square indicates cable location for the solar panel. Right: Photo of Structure Panels A and B in place with solar panel. Note VEML sensor should already be mounted.
+
+* Place the SHT31 sensor on Structure Panel A where there are notches for the zip ties so that the cable is away from the center, and use two zip ties to secure at notches (see Figure 4).
+
+![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/75811760/217cbd64-eeb4-4708-9379-8a108c4e81c0)
+
+Figure 7: SHT31 sensor in place with solar panel and enclosure (to be added later).
+
+
