@@ -63,19 +63,19 @@ The Lilypad firmware consists of an [Arduino sketch](https://github.com/OPEnSLab
 |	PCB	|	Red LED	|	1	|	[Mouser](https://www.mouser.com/ProductDetail/Lite-On/LTST-C191KRKT?qs=BAIUz4Y8PJBLfOhzue0q%252BA%3D%3D)	|	indicator, LTST-C191KRKT	|	0.26	|	0.26	|
 |	PCB	|	D2 (SK34A)	|	1	|	[Mouser](https://www.mouser.com/ProductDetail/Micro-Commercial-Components-MCC/SK34AFL-TP?qs=%2F9jDaHz9Z2hx3laGbsEE%252BA%3D%3D)	|	SK34AFL-TP 	|	0.48	|	0.48	|
 |	PCB	|	C5, C6: CAP CER 10UF 16V X5R 0805	|	2	|	[Mouser](https://www.mouser.com/ProductDetail/Taiyo-Yuden/TMK212BBJ106KG8T?qs=sGAEpiMZZMsh%252B1woXyUXj30ZYomYlxpXTwdB%2FyRwYV8%3D)	|	1276-1096-1-ND	|	0.32	|	0.64	|
-|	PCB	|	X4: BQ24074 IC BATT CHG LI-ION 1CELL 16QFN	|	1	|	[Mouser](https://www.mouser.com/ProductDetail/Texas-Instruments/BQ24074RGTT?qs=ZV%2Fxhq4oszp0gb4MsbpFYw%3D%3D)	|	lipo charging	|	4.38	|	4.38	|
-|	PCB	|	R2, R7, R8, R11: RES 10K OHM 5% 1/8W 0805	|	4	|	[Mouser](https://www.mouser.com/ProductDetail/TE-Connectivity-Holsworthy/1623097-1?qs=sGAEpiMZZMtlubZbdhIBIGSmJ%2FJbdf4CFnz30yzDuYI%3D)	|	311-10KARCT-ND	|	0.21	|	0.84	|
-|	PCB	|	R1, R9: RES 1K OHM 1% 1/4W 0805	|	2	|	[Mouser](https://www.mouser.com/ProductDetail/TE-Connectivity-Holsworthy/1-2176092-8?qs=sGAEpiMZZMtlubZbdhIBIP78WyDTHQZBYHcwkrM3rIc%3D)	|	1-2176092-8; RNCP0805FTD1K00CT-ND	|	0.63	|	1.26	|
-|	PCB	|	R12: RES 4.7K OHM 1% 1/8W 0805	|	1	|	[Mouser](https://www.mouser.com/ProductDetail/Bourns/CR0805-FX-4701ELF?qs=sGAEpiMZZMtlubZbdhIBIDEmHCAUH0R0BIFSm%252BPNBkg%3D)	|	DS18B20 Pullup, 13-RC0805FR-134K7LCT-ND	|	0.1	|	0.1	|
-|	PCB	|	JST 2-Pin	|	1	|	[Adafruit](https://www.adafruit.com/product/1769)	|	battery connector	|	0.75	|	0.75	|
-|	PCB	|	Switch	|	1	|	[Adafruit](https://www.adafruit.com/product/805)	|		|	0.95	|	0.95	|
-|	PCB	|	Headers Swiss Pack (Male)	|	1	|	[Adafruit](https://www.adafruit.com/product/3647)	|		|	5.95	|	5.95	|
-|	PCB	|	Headers Swiss Pack (Female)	|	1	|	[Adafruit](https://www.adafruit.com/product/3646)	|		|	5.95	|	5.95	|
+|	PCB	|	X4: BQ24074 IC BATT CHG LI-ION 1CELL 16QFN	|	1	|	[Mouser](https://www.mouser.com/ProductDetail/Texas-Instruments/BQ24074RGTT?qs=ZV%2Fxhq4oszp0gb4MsbpFYw%3D%3D)	|	lipo charging, BQ24074RGTT	|	4.38	|	4.38	|
+|	PCB	|	R2, R7, R8, R11: RES 10K OHM 5% 1/8W 0805	|	4	|	[Mouser](https://www.mouser.com/ProductDetail/TE-Connectivity-Holsworthy/1623097-1?qs=sGAEpiMZZMtlubZbdhIBIGSmJ%2FJbdf4CFnz30yzDuYI%3D)	|	TMK212BBJ106KG8T	|	0.21	|	0.84	|
+|	PCB	|	R1, R9: RES 1K OHM 1% 1/4W 0805	|	2	|	[Mouser](https://www.mouser.com/ProductDetail/TE-Connectivity-Holsworthy/1-2176092-8?qs=sGAEpiMZZMtlubZbdhIBIP78WyDTHQZBYHcwkrM3rIc%3D)	|	1-2176092-8|	0.63	|	1.26	|
+|	PCB	|	R12: RES 4.7K OHM 1% 1/8W 0805	|	1	|	[Mouser](https://www.mouser.com/ProductDetail/Bourns/CR0805-FX-4701ELF?qs=sGAEpiMZZMtlubZbdhIBIDEmHCAUH0R0BIFSm%252BPNBkg%3D)	|	DS18B20 Pullup, CR0805-FX-4701ELF	|	0.1	|	0.1	|
+|	PCB	|	JST 2-Pin	|	1	|	[Adafruit](https://www.adafruit.com/product/1769)	|	battery connector, 1769	|	0.75	|	0.75	|
+|	PCB	|	Switch	|	1	|	[Adafruit](https://www.adafruit.com/product/805)	|	805	|	0.95	|	0.95	|
+|	PCB	|	Headers Swiss Pack (Male)	|	1	|	[Adafruit](https://www.adafruit.com/product/3647)	|	3647	|	5.95	|	5.95	|
+|	PCB	|	Headers Swiss Pack (Female)	|	1	|	[Adafruit](https://www.adafruit.com/product/3646)	|		3646|	5.95	|	5.95	|
 |	PCB	|	2 pin screw terminal	|	2	|	[Mouser](https://www.mouser.com/ProductDetail/651-1725656)	|	1725656	|	1.94	|	3.88	|
 |	PCB	|	3 pin screw terminal	|	1	|	[Mouser](https://www.mouser.com/ProductDetail/651-1725669)	|	1725669	|	2.89	|	2.89	|
 |	PCB	|	4 pin screw terminal	|	2	|	[Mouser](https://www.mouser.com/ProductDetail/651-1725672)	|	1725672	|	3.85	|	7.7	|
 |		|		|		|		|		|		|		|
-|	Mechanical	|	Pelican 1030 Micro	|	1	|	[Pelican](https://www.pelican.com/us/en/product/cases/micro/1030)	|		|	22.5	|	22.5	|
+|	Mechanical	|	Pelican 1030 Micro	|	1	|	[Pelican](https://www.pelican.com/us/en/product/cases/micro/1030)	|	1030	|	22.5	|	22.5	|
 |	Mechanical	|	EPDM Foam Cord	|	1	|	[McMasterCarr](https://www.mcmaster.com/4339T6/)	|	ID(1/4") OD(3/4")	|	17.1	|	17.1	|
 |	Mechanical	|	Acrylic - 1/4" food safe	|	1	|	[McMaster](https://www.mcmaster.com/8560K593/)	|	8560K593, 8 mm	|	30.37	|	30.37	|
 |	Mechanical	|	Acrylic - 1/8"	|	1	|	[McMaster](https://www.mcmaster.com/8505K741-8505K117/)	|	8505K741-8505K117, 3 mm	|	7.71	|	7.71	|
@@ -87,4 +87,4 @@ The Lilypad firmware consists of an [Arduino sketch](https://github.com/OPEnSLab
 |	Mechanical	|	Clear RTV Silicone Adhesive Sealant	|	1	|	[Amazon](https://www.amazon.com/gp/product/B0002UEPVI/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)	|		|	5.98	|	5.98	|
 |	Mechanical	|	Silicone grease	|	1	|	[Grainger](https://www.grainger.com/product/SUPER-LUBE-Multipurpose-Grease-White-45NA53)	|	Item 45NA53	|	0.8	|	0.8	|
 |	Mechanical	|	Stepped drill bit for PG7	|	1	|	[McMaster](https://www.mcmaster.com/8841A21/)	|	8841A21	|	21.85	|	-	|
-|	Mechanical	|	HDPE bottles	|	2	|	[VWR](https://us.vwr.com/store/product/4589610/vwr-laboratory-bottles-high-density-polyethylene)	|	ChemStores ABB500, VWR 414004-158	|	7.255	|	14.51	|
+|	Mechanical	|	HDPE bottles	|	2	|	[VWR](https://us.vwr.com/store/product/4589610/vwr-laboratory-bottles-high-density-polyethylene)	|	VWR 414004-158	|	7.255	|	14.51	|
