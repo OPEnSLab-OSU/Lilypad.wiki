@@ -46,14 +46,14 @@ The Lilypad firmware consists of an [Arduino sketch](https://github.com/OPEnSLab
 | :--- | :--- | ---: | :--- | :--- | ---: | ---: |
 |	Electrical	|	Feather M0	|	1	|	[Adafruit](https://www.adafruit.com/product/2772)	|	2772	|	19.95	|	19.95	|
 |	Electrical	|	Hypnos v3.2	|	1	|	[OPEnS GitHub](https://github.com/OPEnSLab-OSU/OPEnS-Hypnos/tree/master/Hypnos%20V3.2)	|	In-house Part	|	35	|	35	|
-|	Electrical	|	Coin cell battery	|		|	[Mouser](https://www.mouser.com/ProductDetail/Panasonic-Battery/CR1220?qs=1eQvB6Dk1vgkC%252Bd1qU6JFA%3D%3D)	|		|	1.13	|	1.13	|
+|	Electrical	|	Coin cell battery	|		|	[Mouser](https://www.mouser.com/ProductDetail/Panasonic-Battery/CR1220?qs=1eQvB6Dk1vgkC%252Bd1qU6JFA%3D%3D)	|	CR1220	|	1.13	|	1.13	|
 |	Electrical	|	microSD card	|		|	[Amazon](https://www.amazon.com/SanDisk-microSDHC-Standard-Packaging-SDSQUNC-032G-GN6MA/dp/B010Q57T02/ref=sr_1_5?crid=7X1LCHLGXSMK&keywords=SanDisk+32GB+Ultra+microSDHC&qid=1690476358&s=electronics&sprefix=sandisk+32gb+ultra+microsdhc%2Celectronics%2C192&sr=1-5)	|		|	8.49	|	8.49	|
-|	Electrical	|	SparkFun SARA-R4	|	1	|	[SparkFun](https://www.sparkfun.com/products/14997)	|		|	90.95	|	90.95	|
-|	Electrical	|	SHT31	|	1	|	[DF Robot](https://www.dfrobot.com/product-2160.html)	|		|	19.9	|	19.9	|
+|	Electrical	|	SparkFun SARA-R4	|	1	|	[SparkFun](https://www.sparkfun.com/products/14997)	|	14997 or 15087 with SIM card	|	90.95	|	90.95	|
+|	Electrical	|	SHT31	|	1	|	[DF Robot](https://www.dfrobot.com/product-2160.html)	|	SEN0385	|	19.9	|	19.9	|
 |	Electrical	|	DS18B20	|	1	|	[Adafruit](https://www.adafruit.com/product/381)	|	381	|	9.95	|	9.95	|
 |	Electrical	|	Right Angle VEML7700 Lux Sensor	|	1	|	[Adafruit](https://www.adafruit.com/product/5378)	|	5378	|	4.95	|	4.95	|
 |	Electrical	|	4 wire cable	|	1	|	[Amazon](https://www.amazon.com/Conductor-Electrical-Stranded-Extension-Automotive/dp/B0BVYXPMM4/ref=sr_1_6?crid=RZDPPX77JVVJ&keywords=4%2BConductor%2BElectrical%2BWire%2B22awg&qid=1682638333&s=industrial&sprefix=4%2Bconductor%2Belectrical%2Bwire%2B22awg%2Cindustrial%2C143&sr=1-6&th=1)	|		|	18.49	|	18.49	|
-|	Electrical	|	6W 6V Solar Panel	|	1	|	[VoltaicSystems](https://voltaicsystems.com/6-watt-panel/)	|	1525	|	59	|	59	|
+|	Electrical	|	6W 6V Solar Panel	|	1	|	[VoltaicSystems](https://voltaicsystems.com/6-watt-panel/)	|	P106C	|	59	|	59	|
 |	Electrical	|	10050mAh Battery	|	1	|	[Adafruit](https://www.adafruit.com/product/5035)	|	5035	|	29.98	|	29.98	|
 |	Electrical	|	Thermister	|	1	|	[Adafruit](https://www.adafruit.com/product/372)	|	372	|	4	|	4	|
 |	Electrical	|	Heat shrink	|	1	|	[Amazon](https://www.amazon.com/gp/product/B084GDLSCK/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)	|		|	13.99	|	13.99	|
