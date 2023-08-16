@@ -1,6 +1,6 @@
-Updated Build Guide Here: https://docs.google.com/document/d/1km8rlygf-FKtTNmzKzL4rCd6N3dzsGOMu2EW8piBsoQ/edit?usp=drivesdk
-
 ## Structural Components
+
+Updated Build Guide Here: https://docs.google.com/document/d/1km8rlygf-FKtTNmzKzL4rCd6N3dzsGOMu2EW8piBsoQ/edit?usp=drivesdk
 
 ![image](https://github.com/OPEnSLab-OSU/Lilypad/assets/11322073/4ce5ff5d-c4f8-416e-9e42-540f8639a8e1)
 
