@@ -1,7 +1,7 @@
 Welcome to the Lilypad wiki!
 
 Project Lead: **Colin Hale-Brown**
-Project Members: **Cameron Whitlow**, **Aiden Olsen**
+Project Members: **Cameron Whitlow**, **Aiden Olsen**, **Bryce Truong**
 
 ## Abstract
 
