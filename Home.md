@@ -55,7 +55,7 @@ The Lilypad firmware consists of an [Arduino sketch](https://github.com/OPEnSLab
 |	Electrical	|	4 wire cable	|	1	|	[Amazon](https://www.amazon.com/Conductor-Electrical-Stranded-Extension-Automotive/dp/B0BVYXPMM4/ref=sr_1_6?crid=RZDPPX77JVVJ&keywords=4%2BConductor%2BElectrical%2BWire%2B22awg&qid=1682638333&s=industrial&sprefix=4%2Bconductor%2Belectrical%2Bwire%2B22awg%2Cindustrial%2C143&sr=1-6&th=1)	|		|	18.49	|	18.49	|
 |	Electrical	|	6W 6V Solar Panel	|	1	|	[VoltaicSystems](https://voltaicsystems.com/6-watt-panel/)	|	P106C	|	59	|	59	|
 |	Electrical	|	10050mAh Battery	|	1	|	[Adafruit](https://www.adafruit.com/product/5035)	|	5035	|	29.98	|	29.98	|
-|	Electrical	|	Thermister	|	1	|	[Adafruit](https://www.adafruit.com/product/372)	|	372	|	4	|	4	|
+|	Electrical	|	Thermistor	|	1	|	[Adafruit](https://www.adafruit.com/product/372)	|	372	|	4	|	4	|
 |	Electrical	|	Heat shrink	|	1	|	[Amazon](https://www.amazon.com/gp/product/B084GDLSCK/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1)	|		|	13.99	|	13.99	|
 |		|		|		|		|		|		|		|
 |	PCB	|	LilyPadv2 Motherboard	|	1	|	[OPEnS Github](https://github.com/OPEnSLab-OSU/Lilypad/blob/main/PCB/LP_MotherBoard_v1/lilypad_V2.brd)	|		|	24.50	|	4.90	|
